@@ -1,0 +1,46 @@
+# ===== Root =====
+.DS_Store
+*.log
+
+# ===== IDE =====
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+.cursor/
+.claude/
+
+# ===== Flutter / Dart (mobile/) =====
+mobile/.dart_tool/
+mobile/.flutter-plugins-dependencies
+mobile/.pub-cache/
+mobile/.pub/
+mobile/build/
+mobile/**/doc/api/
+mobile/app.*.symbols
+mobile/app.*.map.json
+mobile/android/app/debug
+mobile/android/app/profile
+mobile/android/app/release
+
+# ===== Java / Maven (server/) =====
+server/target/
+server/*.class
+server/.mvn/wrapper/maven-wrapper.jar
+
+# ===== Node (admin/, web/) =====
+admin/node_modules/
+admin/dist/
+web/node_modules/
+web/dist/
+
+# ===== Docker =====
+pgdata/
+
+# ===== OS =====
+Thumbs.db
+
+# ===== Secrets =====
+.env
+*.env.local
